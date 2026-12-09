@@ -6,6 +6,20 @@
   <title>BoboMusic - Bobo Universe</title>
   <meta name="description" content="BoboMusic — Your Music, Your Way. Discover online and local music, create playlists, and explore flexible listening features." />
   <link rel="stylesheet" href="../../styles.css" />
+  <style>
+    .bm-gallery { width: 100%; }
+    .bm-gallery h2 { margin-bottom: .35rem; }
+    .bm-gallery > p { margin: 0 auto 1rem; }
+    .bm-shot-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; align-items: start; }
+    .bm-shot { margin: 0; padding: 12px; border: 1px solid var(--gold-dim); border-radius: 16px; background: rgba(0,0,0,.26); }
+    .bm-shot a { display: block; border-radius: 12px; overflow: hidden; background: #0e0d11; }
+    .bm-shot a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .bm-shot img { display: block; width: 100%; height: auto; object-fit: contain; }
+    .bm-shot figcaption { display: grid; gap: .35rem; text-align: left; padding-top: .75rem; color: var(--muted); font-size: .92rem; }
+    .bm-shot figcaption strong { color: var(--ink); font-size: 1rem; }
+    @media(max-width: 650px) { .bm-shot-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; } .bm-shot { padding: 8px; } }
+    @media(max-width: 360px) { .bm-shot-grid { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
   <div class="scene" aria-hidden="true">
@@ -65,7 +79,40 @@
       </ul>
       <p class="description">Planned features for future updates. Availability and timing may change.</p>
 
-      <!-- BoboMusic screenshot gallery insertion point -->
+      <section class="bm-gallery" aria-labelledby="bm-gallery-title">
+        <h2 id="bm-gallery-title">Explore BoboMusic</h2>
+        <p class="description">Actual app screenshots. Select any image to see it in full size. Content, advertisements, and availability may vary.</p>
+        <div class="bm-shot-grid">
+        <figure class="bm-shot">
+          <a href="../../assets/screenshots/bobomusic/home.webp" target="_blank" rel="noopener noreferrer" aria-label="View Discover Music screenshot full size"><img src="../../assets/screenshots/bobomusic/home.webp" width="945" height="2048" loading="lazy" decoding="async" alt="BoboMusic: Discover Music" /></a>
+          <figcaption><strong>Discover Music</strong><span>Explore trending and recommended tracks, with guest access and optional VIP.</span></figcaption>
+        </figure>
+        <figure class="bm-shot">
+          <a href="../../assets/screenshots/bobomusic/floating-player.webp" target="_blank" rel="noopener noreferrer" aria-label="View Floating Player screenshot full size"><img src="../../assets/screenshots/bobomusic/floating-player.webp" width="944" height="2048" loading="lazy" decoding="async" alt="BoboMusic: Floating Player" /></a>
+          <figcaption><strong>Floating Player</strong><span>Keep a visible video player with playback controls while browsing your collection.</span></figcaption>
+        </figure>
+        <figure class="bm-shot">
+          <a href="../../assets/screenshots/bobomusic/import-playlist.webp" target="_blank" rel="noopener noreferrer" aria-label="View Import Playlists screenshot full size"><img src="../../assets/screenshots/bobomusic/import-playlist.webp" width="945" height="2048" loading="lazy" decoding="async" alt="BoboMusic: Import Playlists" /></a>
+          <figcaption><strong>Import Playlists</strong><span>Bring supported playlist information into a new BoboMusic playlist.</span></figcaption>
+        </figure>
+        <figure class="bm-shot">
+          <a href="../../assets/screenshots/bobomusic/playlist-types.webp" target="_blank" rel="noopener noreferrer" aria-label="View Three Playlist Types screenshot full size"><img src="../../assets/screenshots/bobomusic/playlist-types.webp" width="945" height="2048" loading="lazy" decoding="async" alt="BoboMusic: Three Playlist Types" /></a>
+          <figcaption><strong>Three Playlist Types</strong><span>Organize online tracks, local files and eligible offline Audius tracks separately.</span></figcaption>
+        </figure>
+        <figure class="bm-shot">
+          <a href="../../assets/screenshots/bobomusic/phone-pocket.webp" target="_blank" rel="noopener noreferrer" aria-label="View Phone Pocket screenshot full size"><img src="../../assets/screenshots/bobomusic/phone-pocket.webp" width="945" height="2048" loading="lazy" decoding="async" alt="BoboMusic: Phone Pocket" /></a>
+          <figcaption><strong>Phone Pocket</strong><span>Adjust screen brightness and use the in-app touch lock.</span></figcaption>
+        </figure>
+        <figure class="bm-shot">
+          <a href="../../assets/screenshots/bobomusic/phone-pocket-locked.webp" target="_blank" rel="noopener noreferrer" aria-label="View Touch Lock screenshot full size"><img src="../../assets/screenshots/bobomusic/phone-pocket-locked.webp" width="945" height="2048" loading="lazy" decoding="async" alt="BoboMusic: Touch Lock" /></a>
+          <figcaption><strong>Touch Lock</strong><span>Prevent accidental touches and hold the unlock control to restore in-app controls.</span></figcaption>
+        </figure>
+        <figure class="bm-shot">
+          <a href="../../assets/screenshots/bobomusic/identify-song.webp" target="_blank" rel="noopener noreferrer" aria-label="View Identify Song (VIP) screenshot full size"><img src="../../assets/screenshots/bobomusic/identify-song.webp" width="945" height="2048" loading="lazy" decoding="async" alt="BoboMusic: Identify Song (VIP)" /></a>
+          <figcaption><strong>Identify Song (VIP)</strong><span>Recognize music playing nearby with BoboMusic VIP.</span></figcaption>
+        </figure>
+        </div>
+      </section>
 
       <h2>Content sources</h2>
       <p class="description">BoboMusic is an independent app. Content availability and playback features depend on the source and its terms. BoboMusic is not affiliated with or endorsed by YouTube, Audius, or other third-party services.</p>
