@@ -7,6 +7,9 @@
   <meta name="description" content="BoboMusic — Your Music, Your Way. Discover online and local music, create playlists, and explore flexible listening features." />
   <link rel="stylesheet" href="../../styles.css" />
   <style>
+    .bm-demo { width: 100%; margin: 1.5rem auto; text-align: center; }
+    .bm-demo-player { display: block; width: 100%; max-width: 360px; aspect-ratio: 9 / 16; height: auto; margin: 0 auto; border: 1px solid var(--gold-dim); border-radius: 16px; background: #0e0d11; }
+    .bm-demo .back-link { margin-top: .75rem; }
     .bm-gallery { width: 100%; }
     .bm-gallery h2 { margin-bottom: .35rem; }
     .bm-gallery > p { margin: 0 auto 1rem; }
@@ -45,6 +48,12 @@
       <img class="banner" src="../../assets/banners/bobomusic-banner.png" width="1009" height="329" alt="BoboMusic" />
       <p class="headline">Your Music, Your Way</p>
       <p class="description">One hybrid music player for your everyday life. Discover online music, organize your own collection, and enjoy local and eligible offline tracks — your music, your way.</p>
+
+      <section class="bm-demo" aria-labelledby="bm-demo-title">
+        <h2 id="bm-demo-title">BoboMusic Demo</h2>
+        <iframe class="bm-demo-player" src="https://www.youtube-nocookie.com/embed/hCCBFxjZ0Rg" title="BoboMusic demo video" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <p class="back-link"><a href="https://www.youtube.com/watch?v=hCCBFxjZ0Rg" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+      </section>
 
       <h2>Feature highlights</h2>
       <ul class="features highlights">
