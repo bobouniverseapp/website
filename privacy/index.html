@@ -290,12 +290,12 @@
 
   <p><b>Account / profile:</b></p>
   <ul>
-    <li>Email and password authentication is provided through Supabase.</li>
+    <li>New accounts and sign-ins use Google Sign-In through Supabase Auth. A Google identity token is sent to Supabase to authenticate the player. The game does not receive the player's Google account password.</li>
+    <li>Supabase provides account information, including the account identifier (Auth UID) and email address, for authentication and account management.</li>
     <li>Players choose a nickname and receive a generated Player ID.</li>
     <li>Account and profile data are stored so the game can provide account and multiplayer features.</li>
     <li>The device stores a session/refresh token so the player can remain signed in.</li>
-    <li>A password-reset email may be sent when the player uses Forgot Password.</li>
-    <li>The password itself is not stored as a local hashed credential on the device.</li>
+    <li>Eligible existing tester accounts created with email/password may continue using their existing signed-in account. Email/password registration and Forgot Password are not offered as the new-account sign-in flow.</li>
   </ul>
 
   <p><b>Lives:</b></p>
@@ -321,7 +321,7 @@
   <p><b>Local device data:</b></p>
   <ul>
     <li>Settings such as Music, SFX, and Vibration.</li>
-    <li>Local dice/cache data (premium dice ownership is re-checked with Google Play when the store is available).</li>
+    <li>Local dice/cache data, including a local copy of account-linked dice ownership. The local copy does not determine whether a premium die is owned.</li>
     <li>Other local state needed for the app session.</li>
   </ul>
   <p>
@@ -334,9 +334,29 @@
   <p><b>Purchases:</b></p>
   <p>
     Optional dice styles may be purchased through <b>Google Play</b>. Google
-    Play handles purchase and payment transactions. Bobo Universe does not
-    collect or store payment-card details. Lives are <b>not</b> an in-app
+    Play handles billing, payment and refund transactions. Bobo Universe does
+    not collect or store payment-card details. Lives are <b>not</b> an in-app
     purchase.
+  </p>
+  <p>
+    Premium dice ownership is linked to the player's Bobo account (Supabase
+    Auth UID). The game sends purchase details, including the Google Play
+    product ID and purchase token, to the Bobo Universe backend for
+    verification with Google Play. A derived account identifier is supplied
+    to Google Play to help associate purchases with the correct account.
+    Verified ownership is stored in Supabase, rather than being determined
+    solely by the device's local data or Google Play purchase history.
+  </p>
+  <p>
+    Purchase records may include the account identifier, product ID,
+    purchase-token hash, order ID when available, purchase and refund dates,
+    and ownership status. Purchase tokens may also be stored to complete
+    pending purchase processing. These records are used to verify and restore
+    eligible purchases, prevent duplicate or unauthorized grants, and
+    reconcile refunds and revoked purchases. When a purchase is refunded or
+    revoked, the corresponding entitlement is updated and access to the
+    refunded dice style may be removed. Refund activity may be recorded for
+    review. Payment and refund transactions remain managed by Google Play.
   </p>
 
   <p><b>Advertising (Google AdMob) and privacy options:</b></p>
