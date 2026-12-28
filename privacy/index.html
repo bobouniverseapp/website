@@ -378,137 +378,178 @@
   </p>
 
   <h2 id="bobomusic-privacy">Product Details: BoboMusic</h2>
+  <p><b>BoboMusic section last updated:</b> December 28, 2026.</p>
   <p>
     <b>BoboMusic</b> is a Bobo Universe music app. Package name:
-    <b>com.bobomusic.app</b>. This section does not change the BoboStop,
-    BoboKnock, BoboPop, or Bobo Snake &amp; Ladder descriptions above.
+    <b>com.bobomusic.app</b>. This section describes BoboMusic's Android
+    implementation and supplements the shared policy above. It does not change
+    the privacy practices described for other Bobo Universe products.
   </p>
 
   <p><b>Account:</b></p>
   <ul>
-    <li>Guest use does not require an account. Playback, search, and normal playlists can be used without signing in.</li>
-    <li>Email registration or sign-in is required before BoboMusic VIP.</li>
-    <li>Account information, including the email address and display name, is stored on the BoboMusic backend.</li>
-    <li>Passwords are stored as bcrypt hashes, not as plaintext.</li>
+    <li>Guest use does not require an account. Playback, search, and normal playlists can be used without signing in. A BoboMusic account is required for VIP.</li>
+    <li>You can register or sign in using email and password, or use Google Sign-In. BoboMusic stores your account ID, email address, display name, account creation information, and account preferences and entitlement records where applicable. Passwords are stored as bcrypt hashes, not as plaintext.</li>
+    <li>When you use Google Sign-In or link a Google account, BoboMusic receives a Google identity token to verify your identity and stores your Google account identifier, email address, and display name as needed for authentication. This does not give BoboMusic access to your private YouTube playlists, Google contacts, or Google account password. Google handles authentication under its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</li>
+    <li>Session credentials and account information needed for the signed-in experience may be stored on your device. If you request a password reset, the backend stores a hashed, time-limited verification code and uses its configured email delivery service to send the code to your email address.</li>
   </ul>
 
   <p><b>Music:</b></p>
   <ul>
-    <li>BoboMusic uses YouTube API Services to search for and display available videos, channels, track information and playlist information, and uses the YouTube embedded player for supported video playback. Google processes requests and playback-related information under the <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</li>
-    <li>Search queries, source playlist addresses, and track identifiers or metadata may be sent to BoboMusic's backend and relevant content providers as needed to provide search, import, matching and playback. Playlist metadata may be stored locally or included in backup and share snapshots described below. Embedded content and advertising providers may use cookies, device storage or similar technologies under their own policies.</li>
-    <li>Online music sources include YouTube and Audius. Audius processes requests under its own policies. Eligible Audius downloads are stored on the device for offline use subject to VIP authorization and content availability. BoboMusic does not offer YouTube audio or video downloads or offline YouTube playback.</li>
-    <li>Google account permissions, if granted, can be managed at <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener noreferrer">Google account security settings</a>. Questions or data deletion requests can be sent to the contact listed below.</li>
-    <li>Local music is accessed from the device.</li>
-    <li>Search history and normal playlists are stored locally on the device. They are not owned by the BoboMusic account.</li>
+    <li>BoboMusic uses YouTube API Services for searches, available video and playlist information, and supported playback through the YouTube embedded player. Google processes requests and playback-related information under its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a> and <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.</li>
+    <li>Online music sources include YouTube and Audius. Search terms, track identifiers, and metadata may be sent to the backend and relevant content providers for searching, matching, importing, and playing tracks. Audius processes requests under the <a href="https://audius.co/documents/PrivacyPolicy.pdf" target="_blank" rel="noopener noreferrer">Audius Privacy Policy</a>. Eligible Audius downloads are stored on the device for offline use, subject to VIP authorization and content availability. BoboMusic does not offer YouTube audio or video downloads or offline YouTube playback.</li>
+    <li>If you import a supported shared or public playlist from YouTube, Musi, Spotify, or Apple Music, BoboMusic uses its link or code and the available playlist information to import or match tracks. BoboMusic does not require your Spotify, Apple Music, or Musi account credentials for these imports and does not copy their audio files. See the <a href="https://feelthemusi.com/pages/privacy_policy.html" target="_blank" rel="noopener noreferrer">Musi Privacy Policy</a>, <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">Spotify Privacy Policy</a>, and <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a>.</li>
+    <li>Google account permissions, if granted, can be managed in <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google account connections</a>. Embedded content and advertising providers may use cookies, device storage, identifiers, or similar technologies under their own policies.</li>
+    <li>With the relevant device permissions, BoboMusic accesses local audio and associated metadata for local playback. Local audio files are not uploaded for backup or sharing. Normal playlists, search history, preferences, and eligible offline downloads are generally stored on the device, except for information sent through the cloud features described below. Android system backup or device transfer may also include some app data, depending on device and system settings.</li>
   </ul>
 
   <p><b>Cloud:</b></p>
   <ul>
-    <li>BoboMusic uses its own backend and MongoDB Atlas for account data and the cloud features described here.</li>
-    <li>Share Playlist and Import Playlist use cloud services. A share code is a copy of portable playlist information. An import job can include a source playlist address and song titles while matching continues.</li>
-    <li>Backup/Restore stores snapshots that can contain playlist metadata, settings, and up to 15 recent search queries.</li>
-    <li>Backup snapshots and share codes are not currently linked to BoboMusic account IDs. Anyone with a valid code can use that backup or share.</li>
-    <li>Local audio files are not uploaded as part of a backup.</li>
+    <li>BoboMusic uses its backend hosted on <a href="https://render.com/privacy" target="_blank" rel="noopener noreferrer">Render</a> and <a href="https://www.mongodb.com/legal/privacy/privacy-policy" target="_blank" rel="noopener noreferrer">MongoDB Atlas</a> for account information and cloud features. These service providers process data to operate and store the service. Data may be processed in countries other than your own.</li>
+    <li>Share Playlist stores a copy of portable playlist information. Import Playlist may store the source playlist address, matching job ID, track titles, artists, and matching results while the import is processed. The backend may also cache search and matching metadata to provide results and reduce repeated provider requests, subject to applicable provider requirements. Where ACRCloud metadata matching is enabled by the backend configuration, relevant search terms and song metadata may also be sent to ACRCloud. This is separate from microphone-based Identify Song.</li>
+    <li>Current compact Backup/Restore snapshots contain playlist names, IDs, types and ordering information, and supported online track references and short titles. Older backup formats may also contain settings and up to 15 recent search queries. Backups do not upload local audio files.</li>
+    <li>Backup snapshots and share codes are not linked to BoboMusic account IDs. Anyone who obtains a valid backup or share code may access the associated snapshot. Keep backup codes private and share playlist codes only when you intend to share their contents. The app is designed to keep up to three entries in its current backup history and request deletion of replaced cloud backups; older codes or snapshots may remain if removal is not completed.</li>
+    <li>To operate the service, enforce usage limits, prevent abuse, and diagnose failures, BoboMusic processes network addresses, account or installation identifiers, request timing, usage counters, and operational diagnostics. Search rate-limit records use hashed identifiers. Identify Song quota records include an account-specific monthly count.</li>
   </ul>
 
   <p><b>Identify Song:</b></p>
   <p>
-    When a person uses Identify Song, BoboMusic may send a short audio sample
-    to ACRCloud so the song can be identified. BoboMusic does not store that
-    sample in the BoboMusic account database. This policy does not describe
-    how long ACRCloud keeps a sample. ACRCloud processes the sample under its
-    own policy.
+    When you choose to use the VIP Identify Song feature and grant microphone
+    permission, BoboMusic records a short audio sample (which may include
+    surrounding sounds or voices) and uploads it to the BoboMusic backend.
+    The backend forwards the sample to ACRCloud for recognition and uses the
+    returned song information to find matching music. BoboMusic does not
+    save the recording in its account database. A temporary recording file
+    may remain in the app's device storage. BoboMusic does not claim that
+    ACRCloud immediately deletes the sample or that it has a particular
+    retention period. ACRCloud processes the submitted audio under its
+    applicable service terms and data protection arrangements:
+    <a href="https://www.acrcloud.com/terms/" target="_blank" rel="noopener noreferrer">Terms of Use</a>,
+    <a href="https://www.acrcloud.com/dpa/" target="_blank" rel="noopener noreferrer">Data Processing Addendum</a>
+    and <a href="https://www.acrcloud.com/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
+    You can disable microphone access through your device settings.
   </p>
 
   <p><b>VIP:</b></p>
   <ul>
-    <li>VIP entitlement and trial history are associated with the BoboMusic account.</li>
-    <li>A random install ID is used for the one-active-VIP-device rule. The same install ID may also be used to limit referral abuse.</li>
-    <li>BoboMusic does not collect an IMEI, MEID, device serial, or SIM identifier for this feature.</li>
-    <li>Reviewer access is a server-controlled VIP entitlement. It is not a Google Play subscription and does not create a purchase record.</li>
-    <li>Where VIP subscriptions are offered, Google Play processes payment and BoboMusic does not collect payment-card details. VIP entitlement and offline authorization are used to provide eligible features. Subscription management and account deletion are separate.</li>
+    <li>VIP entitlement, subscription and historical trial information are associated with the BoboMusic account. A randomly generated installation ID is used for session/device enforcement and referral-abuse prevention. Where trial eligibility is checked on Android, a hash derived from Android's app-scoped Android ID may also be used to prevent repeated trials. These features do not require an IMEI, MEID, device serial number, or SIM identifier.</li>
+    <li>Reviewer access is a separately controlled VIP entitlement, not a Google Play subscription or purchase.</li>
+    <li>Google Play processes subscription payments. BoboMusic uses purchase tokens to verify purchases and stores token hashes, related account and product identifiers, subscription status, entitlement dates, and purchase-verification records to provide and protect VIP. BoboMusic does not receive payment-card details. Subscription management and account deletion are separate.</li>
   </ul>
 
   <p><b>Listening activity:</b></p>
   <p>
-    When a person is signed in, BoboMusic may store a running total of listening
-    time on that account. Listening by a guest is not stored in the BoboMusic
-    account database.
+    When you are signed in, BoboMusic may store an aggregate listening-time
+    total on your account. Guest listening totals are not stored in the
+    BoboMusic account database. Content and advertising providers may
+    independently process interactions with their services.
   </p>
 
   <p><b>Advertising (Google AdMob):</b></p>
   <p>
-    The BoboMusic Android app includes the Google Mobile Ads / AdMob SDK.
-    A person using BoboMusic without VIP may be shown:
-  </p>
-  <ul>
-    <li>an App Open advertisement;</li>
-    <li>a banner on Home and on Search;</li>
-    <li>a Native Advanced advertisement in search results, labeled as an advertisement and not presented as a song;</li>
-    <li>a listening interstitial during a playback break.</li>
-  </ul>
-  <p>
-    BoboMusic VIP, including reviewer access, is not shown these BoboMusic commercial advertisements. YouTube and other third-party providers may serve their own advertising independently of BoboMusic VIP. BoboMusic does not use rewarded advertisements.
+    BoboMusic Android includes the Google Mobile Ads SDK (AdMob). Users without
+    VIP may see App Open ads, Home and Search banner ads, labeled native ads
+    in search results, and listening interstitials during playback breaks.
+    VIP, including reviewer access, removes these BoboMusic commercial ads,
+    not ads served independently by YouTube or other content providers. The
+    current Android app does not display rewarded ads.
   </p>
   <p>
-    When an advertisement is requested, the Google Mobile Ads SDK may process
-    an advertising identifier and advertising-related information such as ad
-    interactions, device information, and diagnostics, as described in the
-    Advertising and Google AdMob section above. BoboMusic does not sell that
-    information and does not operate a separate advertising backend. Google
-    processes it under Google's policies. BoboMusic does not currently show a
-    consent choice for advertising.
+    Google may process IP addresses, device and advertising identifiers,
+    app and ad interactions, and diagnostics for ad delivery, measurement,
+    personalization where permitted, performance, and fraud prevention.
+    These data are processed under Google's policies as described in the
+    Advertising and Google AdMob section above. BoboMusic does not operate
+    a separate advertising backend or sell personal information. Google
+    and its advertising partners may process information through the SDK
+    for the purposes described in their policies.
+    See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
+    and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from partner apps</a>.
+  </p>
+  <p><b>Advertising privacy choices (Google User Messaging Platform):</b></p>
+  <p>
+    BoboMusic integrates Google's User Messaging Platform (UMP) to obtain or
+    update advertising privacy choices and show applicable privacy messages.
+    Which messages and choices are presented depends on your region,
+    applicable requirements, and the privacy messages configured in AdMob.
+    In Android versions that include the updated UMP integration, the app is
+    designed to check whether Google permits ad requests before loading or
+    displaying BoboMusic ads, including App Open, banner, native and
+    listening interstitial ads. Earlier Android versions use the UMP
+    consent check in the App Open display flow and may not apply it to every
+    ad request.
+  </p>
+  <p>
+    In Android versions that include the updated UMP integration, a
+    <b>Privacy options</b> control is available under Settings → Privacy
+    when Google UMP indicates that the entry point is required. If it is
+    available in your version, you can use it to revisit the advertising
+    privacy choices available to you. Availability depends on the app
+    version and applicable privacy message requirements. You can also manage certain advertising settings
+    using your device or Google account controls. Changing consent does not
+    necessarily eliminate advertising or all information processing; other ads
+    may still be served where permitted. Google UMP manages Google advertising
+    privacy choices and does not constitute a global consent setting for
+    Meta App Events or third-party content playback.
   </p>
 
   <p><b>Installation measurement (Meta App Events):</b></p>
   <p>
-    The BoboMusic Android app includes Meta App Events to measure app installs
-    and app opens, and to support advertising attribution for Facebook and
-    Instagram. These events can be sent without a BoboMusic account.
-    BoboMusic does not use Meta for Facebook Login, content sharing, Audience
-    Network, custom events, or automatic purchase and subscription logging.
-  </p>
-  <p>
-    Collection of the Android advertising identifier by Meta is turned
-    <b>off</b>. BoboMusic does not yet show a consent choice for that
-    collection, and the advertising identifier is not sent to Meta unless a
-    required consent choice exists and is granted. Install and app-open events
-    may still be sent without that identifier. Meta processes event information
-    under the
-    <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a>.
+    The BoboMusic Android app integrates Meta App Events for installation
+    measurement, app opens, and advertising attribution for Facebook and
+    Instagram. Automatic app-event logging is enabled in the SDK; Meta may
+    process automatically generated app-event and device or network
+    information even when you do not have a BoboMusic account. BoboMusic
+    does not implement Facebook Login, Meta content sharing, Meta Audience
+    Network, or custom Meta app events. Collection of the Android advertising
+    identifier by the Meta SDK is disabled in the current implementation.
+    Disabling this identifier does not disable all Meta event processing.
+    Meta processes event information under its
+    <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
   </p>
 
-  <p><b>Features BoboMusic does not currently use:</b></p>
-  <ul>
-    <li>offline downloads of YouTube audio or video;</li>
-    <li>rewarded advertisements;</li>
-    <li>a consent screen for advertising or for Meta advertising-identifier collection;</li>
-    <li>separate Bobo Universe crash-reporting services.</li>
-  </ul>
-
-  <p><b>Delete Account:</b></p>
+  <p><b>Data retention, removal, and account deletion:</b></p>
   <p>
-    A signed-in person can delete the BoboMusic account from
-    <b>Settings → Delete account</b> after entering the current password and
-    confirming with DELETE. Successful deletion removes the BoboMusic account
-    and profile, login credentials, password-reset records, legacy
-    account-linked cloud playlists, and personal account links in referral
-    records.
+    Account information is stored while the account exists. A signed-in user
+    can delete the BoboMusic account from <b>Settings → Delete account</b>
+    by confirming with DELETE and providing the current password if the
+    account has a password. A Google-only account without a BoboMusic password
+    does not require one. Successful deletion removes the account and
+    profile, login credentials including the stored Google account link,
+    account listening total, password-reset records, legacy account-linked
+    cloud playlists, and personal account links in referral records.
   </p>
   <p>
-    Playlists, search history, audio files, and Phone Pocket settings stored
-    only on the device remain on that device. Backup snapshots and share codes
-    that are not linked to the account may remain usable by anyone who has the
-    code. When the deleted account had used a trial or had a purchase record,
-    BoboMusic may keep a limited retention record: a hash of the email address,
-    the trial-used flag and trial dates when those exist, a hash of the purchase
-    token when one exists, related subscription status and entitlement end when
-    those exist, and the deletion time. That record does not include the
-    plaintext email address, name, password, or listening total. It is kept to
-    prevent a repeated trial or reuse of the same purchase, and it can be copied
-    onto a later account created with the same email without restoring VIP.
-    Referral device-lock records may also remain without the account name, email,
-    or password.
+    Deletion clears the local signed-in session. It does not necessarily
+    remove every device-stored file, preference, or playlist; you can manage
+    local content in the app or clear the app's data using device settings.
+    Backup snapshots, playlist shares, and import jobs are not account-linked
+    and are not automatically deleted with the account. For help removing such
+    records, contact us with the relevant code or job reference, where
+    available. Do not send passwords or purchase tokens by email.
+  </p>
+  <p>
+    Where an account had used a trial or had a verified purchase, BoboMusic
+    may retain a limited record consisting of the hashed email address,
+    trial-use flag and dates, purchase-token hash or hashes, related
+    subscription status and entitlement end, and deletion timestamp. This
+    record does not contain the plaintext email address, name, password, or
+    listening total. It is used to prevent repeated trials and purchase reuse,
+    and relevant trial or purchase-lock information may be carried onto a
+    later account with the same email without automatically restoring VIP.
+    Referral device locks, hashed Android trial-device locks, purchase-token
+    ledger records (including internal account identifiers and purchase
+    status), and usage-limit or quota records may also remain for abuse
+    prevention and purchase verification. These records are not necessarily
+    anonymous merely because an identifier is hashed.
+  </p>
+  <p>
+    The current implementation does not define a fixed automatic retention
+    period for all of these retained records, unlinked snapshots, shares,
+    import jobs, or operational records. Retention of provider-processed data
+    is governed by the applicable provider policies and arrangements. For
+    questions about retention or to request access, correction, or deletion
+    of data BoboMusic controls, contact the email address listed below.
   </p>
   <p>
     Deleting a BoboMusic account does <b>not</b> cancel Google Play billing.
