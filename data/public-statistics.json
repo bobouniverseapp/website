@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "downloads": {
+    "metric": "google_play_first_time_user_acquisitions_cumulative",
+    "through": "2026-12-28",
+    "products": {
+      "bobomusic": 18,
+      "bobosnakeandladder": 18,
+      "bobostop": 70,
+      "bobopop": 16,
+      "boboknock": 20
+    }
+  },
+  "visitors": null
+}
