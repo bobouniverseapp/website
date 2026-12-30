@@ -30,7 +30,7 @@
       const v = data.visitors;
       if (v && v.metric === 'ga4_total_users' && validDate(v.since) && validDate(v.through) && v.since <= v.through && validCount(v.count)) {
         show('[data-visitors]', v.count);
-        note('[data-visitors-note]', 'Measured website visitors since '+dateFmt.format(new Date(v.since))+'; through '+dateFmt.format(new Date(v.through))+'.');
+        note('[data-visitors-note]', 'Analytics-measured visitors (consenting browsers) since '+dateFmt.format(new Date(v.since))+'; through '+dateFmt.format(new Date(v.through))+'.');
       }
       const stats = document.querySelector('.public-stats');
       if (stats && stats.querySelector('.stat-item:not([hidden])')) stats.hidden = false;

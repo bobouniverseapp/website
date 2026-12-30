@@ -1,0 +1,10 @@
+.bobo-analytics-panel[hidden]{display:none!important}
+.bobo-analytics-panel{position:fixed;bottom:12px;left:12px;z-index:10000;box-sizing:border-box;width:min(420px,calc(100% - 24px));padding:16px;border:1px solid #b59147;border-radius:10px;background:#20170f;color:#f3e7cf;text-align:left;font:14px/1.5 system-ui,sans-serif;box-shadow:0 5px 24px #0008}
+.bobo-analytics-panel strong{font-size:16px;color:#f4d38a}
+.bobo-analytics-panel p{margin:6px 0 12px;color:inherit;text-align:left}
+.bobo-analytics-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.bobo-analytics-actions button{font:inherit;color:#f3e7cf;background:#392a1c;border:1px solid #c09b54;border-radius:5px;padding:8px 12px;cursor:pointer}
+.bobo-analytics-actions a{color:#f4d38a;text-decoration:underline}
+.bobo-analytics-settings{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
+.bobo-analytics-settings-wrap{text-align:center}
+.bobo-analytics-panel button:focus-visible,.bobo-analytics-settings:focus-visible{outline:2px solid #f4d38a;outline-offset:3px}
