@@ -6,6 +6,8 @@
   <title>Bobo Universe</title>
   <meta name="description" content="Bobo Universe apps: BoboMusic, Bobo Snake &amp; Ladder, BoboStop, BoboPop, and BoboKnock." />
   <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./statistics.css" />
+  <script src="./statistics.js" defer></script>
 </head>
 <body>
   <div class="scene" aria-hidden="true">
@@ -20,6 +22,12 @@
   <header class="hero">
     <img class="logo" src="./assets/logo.png" width="948" height="256" alt="Bobo Universe" />
     <p class="tagline">Simple apps that make life easier.</p>
+    <section class="public-stats" aria-label="Bobo Universe statistics" hidden>
+      <div class="stat-item" data-visitors hidden><strong></strong><span>Website visitors</span></div>
+      <div class="stat-item" data-total-downloads hidden><strong></strong><span>Total downloads</span></div>
+    </section>
+    <p class="stats-note" data-stats-note hidden></p>
+    <p class="stats-note" data-visitors-note hidden></p>
   </header>
 
   <main>
@@ -27,7 +35,7 @@
       <a class="banner-link" href="./products/bobomusic/" aria-label="BoboMusic product information">
         <img class="banner" src="./assets/banners/bobomusic-banner.png" width="1009" height="329" alt="BoboMusic" />
       </a>
-      <p class="description">Your Music, Your Way. Discover music, organize playlists, and enjoy online, local, and eligible offline tracks with one hybrid music player.</p>
+      <p class="description">Your Music, Your Way. Discover music, organize playlists, and enjoy online, local, and eligible offline tracks with one hybrid music player.<span class="product-downloads" data-product-downloads="bobomusic" hidden><strong></strong> downloads</span></p>
       <div class="status">
         <img src="./assets/ui/upcoming.png" width="1032" height="312" alt="Upcoming" />
         <span class="delete-spacer" aria-hidden="true">Delete Account</span>
@@ -44,7 +52,7 @@
       <a class="banner-link" href="./products/bobosnakeandladder/" aria-label="Bobo Snake and Ladder product information">
         <img class="banner" src="./assets/banners/bobosnakeandladder-banner.png" width="1007" height="331" alt="Bobo Snake &amp; Ladder" />
       </a>
-      <p class="description">A mobile board game. Roll the dice, climb ladders, and dodge snakes.</p>
+      <p class="description">A mobile board game. Roll the dice, climb ladders, and dodge snakes.<span class="product-downloads" data-product-downloads="bobosnakeandladder" hidden><strong></strong> downloads</span></p>
       <div class="status">
         <img src="./assets/ui/live.png" width="1032" height="312" alt="Live" />
         <span class="delete-spacer" aria-hidden="true">Delete Account</span>
@@ -63,7 +71,7 @@
       <a class="banner-link" href="./products/bobostop/" aria-label="BoboStop product information">
         <img class="banner" src="./assets/banners/bobostop-banner.png" width="970" height="312" alt="BoboStop" />
       </a>
-      <p class="description">Voice-first reminders. Speak the task, date, and time, then review it before it is saved.</p>
+      <p class="description">Voice-first reminders. Speak the task, date, and time, then review it before it is saved.<span class="product-downloads" data-product-downloads="bobostop" hidden><strong></strong> downloads</span></p>
       <div class="status">
         <img src="./assets/ui/live.png" width="1032" height="312" alt="Live" />
         <span class="delete-spacer" aria-hidden="true">Delete Account</span>
@@ -82,7 +90,7 @@
       <a class="banner-link" href="./products/bobopop/" aria-label="BoboPop product information">
         <img class="banner" src="./assets/banners/bobopop-banner.png" width="1003" height="311" alt="BoboPop" />
       </a>
-      <p class="description">A bubble-popping arcade game. Pop the friendly bubbles and watch out for bombs.</p>
+      <p class="description">A bubble-popping arcade game. Pop the friendly bubbles and watch out for bombs.<span class="product-downloads" data-product-downloads="bobopop" hidden><strong></strong> downloads</span></p>
       <div class="status">
         <img src="./assets/ui/live.png" width="1032" height="312" alt="Live" />
         <span class="delete-spacer" aria-hidden="true">Delete Account</span>
@@ -101,7 +109,7 @@
       <a class="banner-link" href="./products/boboknock/" aria-label="BoboKnock product information">
         <img class="banner" src="./assets/banners/boboknock-banner.png" width="985" height="327" alt="BoboKnock" />
       </a>
-      <p class="description">A haunted-mansion game. Choose a door, face what is behind it, and keep going.</p>
+      <p class="description">A haunted-mansion game. Choose a door, face what is behind it, and keep going.<span class="product-downloads" data-product-downloads="boboknock" hidden><strong></strong> downloads</span></p>
       <div class="status">
         <img src="./assets/ui/live.png" width="1032" height="312" alt="Live" />
         <span class="delete-spacer" aria-hidden="true">Delete Account</span>
